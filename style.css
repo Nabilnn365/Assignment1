@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    width: 1600px;
+    height: 92px;
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.option{
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    gap: 32px;
+}
+.btn{
+    background-color: #30B868;
+    color: #FFFFFF;
+    border-radius: 4px;
+    padding: 16px 12px;
+}
+.option a{
+    text-decoration: none;
+    color: black;
+}
