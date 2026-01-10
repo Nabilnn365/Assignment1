@@ -22,10 +22,17 @@ nav{
     color: #FFFFFF;
     border-radius: 4px;
     padding: 16px 12px;
+    cursor: pointer;
+}
+.navbtn:hover{
+  background-color:slategrey;
 }
 .option a{
     text-decoration: none;
     color: black;
+}
+.option a:hover{
+  color: #30B868;
 }
 .textc{
      color: #30B868;
@@ -54,6 +61,7 @@ nav{
   margin-bottom: 30px;
   color: #FFFFFF;
   text-align: center;
+  margin-top: 16px;
 }
 
 .banbtn {
@@ -63,6 +71,12 @@ nav{
     color: #FFFFFF;
     width: 251px;
     height: 52px;
+    cursor: pointer;
+    gap: 10px;
+    align-items: center;
+}
+.banbtn:hover{
+  background-color:lightskyblue;
 }
 
 .banbtn1 {
@@ -70,9 +84,84 @@ nav{
     background-color: transparent;
     color: #FFFFFF;
     border-radius: 4px;
-    font-style: 600px;
     width: 198px;
     height: 52px;
-
+    cursor: pointer;
+    border: solid .5px #FFFFFF;
+    align-items: center;
+    gap: 10px;
+}
+.banbtn1:hover{
+  background-color:#001931;
+}
+.info-heading{
+  /* margin: 0, auto; */
+  margin-top: 30px;
+  max-width: 1300px;
+  text-align: center;
+}
+.info-heading h2{
+  font-size: 48px;
+  font-style: bolder;
+  color: #001931;
+  text-align: center;
+}
+.info-heading p{
+  font-size: 16px;
+  line-height: 20px;
+  align-items: center;
+  color: #627382;
+  margin-bottom: 44px;
+  margin-top: 16px;
 }
 
+#info{
+  padding-top: 0% auto;
+}
+#info .info-container{
+  width: 81.25%;
+  max-width: 1360px;
+  margin: 0 auto;
+}
+#info .info-container .card-box{
+  display: flex;
+  justify-content: center;
+  /* background-color: lightgreen; */
+  gap: 24px;
+}
+#info .info-container .card-box .card{
+  padding: 24px 24px 24px 24px;
+  /* background-color: lightgreen; */
+  width: 322px;
+  height: 300px;
+  align-items: center;
+  border-radius: 8px;
+  gap: 16px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  /* border: 1px solid red; */
+  box-shadow: 0 0 8px 0 #eee4e4;
+  flex-wrap: wrap;
+  border: .1px solid white;
+}
+.card img{
+  max-width: 32px;
+  /* margin-top: 83.54px; */
+  margin-bottom: 30px;
+  /* border-radius: 20px; */
+  align-items: center;
+  background-color: #F95555;
+  /* margin-top: 83.54px; */
+}
+#info .info-container .card-box h3{
+  font-size: 16px;
+  color: #001931;
+  margin-bottom: 16px;
+}
+#info .info-container .card-box p{
+  font-size: 16px;
+  line-height: 20px;
+  color: #627382;
+  text-align: center;
+}
